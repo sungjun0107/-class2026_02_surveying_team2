@@ -405,7 +405,7 @@ R²는 모형 A 0.297, 모형 B 0.238, 모형 C 0.357이었다. 환경변수만 
 **3. 세부목적 3 —** 최소 유효 관측 일수 기준에 대한 민감도. 기준을 1·3·5·7·10일로 변경해도 모든 계절에서 양의 관계와 계수의 크기 순서(봄·가을·여름·겨울)는 유지되었다. 다만 봄 계수는 3일 기준 1.034°C/SD에서 10일 기준 1.345°C/SD로 증가했다. 관계의 방향은 일관되었지만, 추정된 크기는 자료 선별 기준에 따라 달라질 수 있다.
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
-  <figure style="margin: 0; text-align: center; width: 80%;">
+  <figure style="margin: 0; text-align: center; width: 100%;">
     <img src="figures/busan_nighttime_results.png" alt="그림 설명" style="width: 100%; height: auto;">
     <figcaption style="font-size: 0.9em; color: #555; margin-top: 8px;"></figcaption>
   </figure>
