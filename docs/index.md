@@ -382,7 +382,7 @@ R²는 모형 A 0.297, 모형 B 0.238, 모형 C 0.357이었다. 환경변수만 
 겨울의 계수가 작게 추정된 데에도 일사, 지표의 열 저장·방출, 바람 등 계절별 조건의 차이가 관여했을 가능성이 있다. 다만 분석에서 연월 평균을 제거했으므로, 겨울의 기온이 전반적으로 낮다는 사실만으로 봄과 겨울의 계수 차이를 설명할 수는 없다. 여기서 비교한 것은 계절별 평균온도가 아니라 각 연월 안에서 야간조명 강도 차이에 대응하는 격자 간 LST 차이의 기울기다.
 <div style="display: flex; justify-content: center; margin: 20px 0;">
   <figure style="margin: 0; text-align: center; width: 110%;">
-    <img src="figures/토의그림2.png" alt="그림 설명" style="width: 100%; height: auto;">
+    <img src="figures/IMG_8191.png" alt="그림 설명" style="width: 100%; height: auto;">
     <figcaption style="font-size: 0.9em; color: #555; margin-top: 8px;"></figcaption>
   </figure>
 </div>
